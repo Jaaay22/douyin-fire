@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+*.local.html
+douyin-dom*.html
+upload/
+1.html
+2.html
+image.png
